@@ -1,0 +1,15 @@
+[package]
+name = "ara1787"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1787 Stadium and Arena Atlas - local stadium atlas, no external crates"
+license = "MIT"
+[lib]
+name = "ara1787"
+path = "src/lib.rs"
+[[bin]]
+name = "ara1787"
+path = "src/main.rs"
+[profile.release]
+opt-level = 3
+debug = false
